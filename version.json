@@ -1,0 +1,7 @@
+{
+  "version": "2.5.1",
+  "release_date": "2026-12-16",
+  "is_mandatory": false,
+  "changelog": "• Búsqueda automática mejorada de bases de datos previas (Sindy_OMS_2.1, accesos directos .lnk y discos C:, D:, E:).\n• Botón manual de fusión no destructiva e historial legacy_sync.log.\n• Perfiles médicos individuales en recetas y módulo de Pediatría / Niño Sano.",
+  "download_url": "https://github.com/pepe-800/lile_expedientes2.-/releases/download/v2.5.1/1_Instalador_LiLe_Expedientes_2.5_Setup.exe"
+}
