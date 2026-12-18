@@ -1,7 +1,7 @@
 {
-  "version": "2.5.1",
-  "release_date": "2026-12-16",
+  "version": "2.5.2",
+  "release_date": "2026-12-18",
   "is_mandatory": false,
-  "changelog": "• Búsqueda automática mejorada de bases de datos previas (Sindy_OMS_2.1, accesos directos .lnk y discos C:, D:, E:).\n• Botón manual de fusión no destructiva e historial legacy_sync.log.\n• Perfiles médicos individuales en recetas y módulo de Pediatría / Niño Sano.",
-  "download_url": "https://github.com/pepe-800/lile_expedientes2.-/releases/download/v2.5.1/1_Instalador_LiLe_Expedientes_2.5_Setup.exe"
+  "changelog": "• Buscador inteligente actualizado: ahora detecta también bases medico.db, medicos.db, cclinica base de sindy.db, carpetas con tildes (Médico/Clínica), Descargas, Registro de Windows y todos los accesos directos (en menos de 3 segundos).\n• Nuevo botón 'Buscar Bases Anteriores en Toda la PC e Importar' tanto en Configuración como en Respaldos.\n• Soporte de fusión directa para respaldos cifrados (.lilebak), SQLite (.db) y aviso automático cuando la base ya está sincronizada o vacía (elimina reportes confusos 0,0,0,0).\n• Notificación automática al iniciar cuando se importan pacientes o consultas nuevas.",
+  "download_url": "https://github.com/pepe-800/lile_expedientes2.-/releases/download/v2.5.2/1_Instalador_LiLe_Expedientes_2.5_Setup.exe"
 }
