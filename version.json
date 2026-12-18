@@ -1,7 +1,7 @@
 {
-  "version": "2.5.2",
+  "version": "2.5.3",
   "release_date": "2026-12-18",
   "is_mandatory": false,
-  "changelog": "• Buscador inteligente actualizado: ahora detecta también bases medico.db, medicos.db, cclinica base de sindy.db, carpetas con tildes (Médico/Clínica), Descargas, Registro de Windows y todos los accesos directos (en menos de 3 segundos).\n• Nuevo botón 'Buscar Bases Anteriores en Toda la PC e Importar' tanto en Configuración como en Respaldos.\n• Soporte de fusión directa para respaldos cifrados (.lilebak), SQLite (.db) y aviso automático cuando la base ya está sincronizada o vacía (elimina reportes confusos 0,0,0,0).\n• Notificación automática al iniciar cuando se importan pacientes o consultas nuevas.",
-  "download_url": "https://github.com/pepe-800/lile_expedientes2.-/releases/download/v2.5.2/1_Instalador_LiLe_Expedientes_2.5_Setup.exe"
+  "changelog": "• Mejora integral de Pediatría solicitada por el especialista:\n  - Perímetro Cefálico (PC) y Perímetro Abdominal (PA) en Pediatría y Consulta Médica.\n  - Percentilas OMS exactas (P1–P99 y puntaje Z) para Peso, Talla, Perímetro Cefálico e IMC, más tabla de referencia rápida P3–P97.\n  - Ficha APP Perinatal y Postnatal completa (G/P/C/A, Capurro/Ballard, Apgar, Silverman, Reanimación, UCIN, Ictericia/Fototerapia, Grupo/Rh, Tamices y Hospitalizaciones).\n  - Botón de 1 clic en Consulta Médica y Pediatría para insertar Somatometría (PC/PA), Percentilas y APP Perinatal/Postnatal directo en la nota médica.",
+  "download_url": "https://github.com/pepe-800/lile_expedientes2.-/releases/download/v2.5.3/1_Instalador_LiLe_Expedientes_2.5_Setup.exe"
 }
