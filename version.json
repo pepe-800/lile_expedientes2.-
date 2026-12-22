@@ -1,7 +1,7 @@
 {
-  "version": "2.5.6",
+  "version": "2.5.7",
   "release_date": "2026-12-22",
   "is_mandatory": false,
-  "changelog": "• Nueva impresión profesional de notas médicas en PDF de 1 hoja Carta (NOM-004-SSA3-2012) con membrete, cédula del médico activo, alerta de alergias y línea de firma.\n• Botones de 1 clic (sin navegador) para imprimir la consulta actual, notas del historial, expediente completo del paciente y notas especializadas.\n• Carnet / Resumen de Niño Sano ahora exporta y abre un PDF real directamente.\n• Signos vitales más limpios: oculta Glucosa en 0, peso a 3 decimales (ej. 9.990 kg), PC, P. Abdominal y percentilas OMS Niño/Niña sin etiqueta de adulto.\n• Incluye todas las mejoras de v2.5.5 (sincronización de paciente activo, Consulta ↔ Pediatría, orden A–Z real, búsqueda Nombre/CURP y checkpoint WAL).",
-  "download_url": "https://github.com/pepe-800/lile_expedientes2.-/releases/download/v2.5.6/1_Instalador_LiLe_Expedientes_2.5_Setup.exe"
+  "changelog": "• Monitoreo silencioso de versión y estado técnico hacia Google Sheets (Drive) y alertas de cambio de versión en ntfy (cero nombres ni datos clínicos de pacientes).\n• Nuevo botón 'Enviar Reporte de Estado (Soporte)' en Configuración para diagnóstico instantáneo.\n• Nuevo visor 'Historial de Cambios y Mejoras' (v2.5.1 a v2.5.7) dentro de Configuración.\n• Incluye impresión profesional de notas médicas en PDF de 1 hoja Carta (NOM-004), sincronización Consulta ↔ Pediatría, peso 3 decimales, tablas OMS Niño/Niña y checkpoint WAL.",
+  "download_url": "https://github.com/pepe-800/lile_expedientes2.-/releases/download/v2.5.7/1_Instalador_LiLe_Expedientes_2.5_Setup.exe"
 }
