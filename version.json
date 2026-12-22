@@ -1,7 +1,7 @@
 {
-  "version": "2.5.5",
+  "version": "2.5.6",
   "release_date": "2026-12-22",
   "is_mandatory": false,
-  "changelog": "• Sincronización automática del paciente activo entre Pacientes, Consulta Médica, Historial/Notas y Pediatría.\n• Sincronización bidireccional Consulta Médica ↔ Pediatría (controles, peso, talla, PC y P. Abdominal).\n• Peso con 3 decimales (ej. 9.990 kg) en Consulta Médica, Pediatría e Historia Clínica.\n• Tablas oficiales OMS 0–24 meses, 2–5 años y 5–19 años diferenciadas Niño/Niña; elimina etiqueta de adulto (<18.5) en menores.\n• Expediente e Historia Clínica automáticos según edad (<18 años: formato pediátrico con APP Prenatal, Perinatal y Postnatal).\n• Orden alfabético A–Z real (sin distinción de mayúsculas ni acentos) y búsqueda rápida por Nombre y CURP en todos los módulos.\n• Mayor seguridad de guardado con checkpoint WAL automático y registro de errores (error_log.txt).\n• Incluye actualización automática silenciosa dentro del programa.",
-  "download_url": "https://github.com/pepe-800/lile_expedientes2.-/releases/download/v2.5.5/1_Instalador_LiLe_Expedientes_2.5_Setup.exe"
+  "changelog": "• Nueva impresión profesional de notas médicas en PDF de 1 hoja Carta (NOM-004-SSA3-2012) con membrete, cédula del médico activo, alerta de alergias y línea de firma.\n• Botones de 1 clic (sin navegador) para imprimir la consulta actual, notas del historial, expediente completo del paciente y notas especializadas.\n• Carnet / Resumen de Niño Sano ahora exporta y abre un PDF real directamente.\n• Signos vitales más limpios: oculta Glucosa en 0, peso a 3 decimales (ej. 9.990 kg), PC, P. Abdominal y percentilas OMS Niño/Niña sin etiqueta de adulto.\n• Incluye todas las mejoras de v2.5.5 (sincronización de paciente activo, Consulta ↔ Pediatría, orden A–Z real, búsqueda Nombre/CURP y checkpoint WAL).",
+  "download_url": "https://github.com/pepe-800/lile_expedientes2.-/releases/download/v2.5.6/1_Instalador_LiLe_Expedientes_2.5_Setup.exe"
 }
