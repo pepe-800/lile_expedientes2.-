@@ -1,7 +1,7 @@
 {
-  "version": "2.5.4",
+  "version": "2.5.5",
   "release_date": "2026-12-22",
   "is_mandatory": false,
-  "changelog": "• Actualización automática silenciosa dentro del programa (sin pasar por navegador ni bloqueos de descarga).\n• Al abrir el sistema, busca actualizaciones en segundo plano, descarga con barra de progreso, instala conservando tu licencia y base de datos, y se reinicia automáticamente.\n• Incluye todas las mejoras de Pediatría Pro (PC, PA, Percentilas OMS P3–P97 y APP Perinatal/Postnatal).",
-  "download_url": "https://github.com/pepe-800/lile_expedientes2.-/releases/download/v2.5.4/1_Instalador_LiLe_Expedientes_2.5_Setup.exe"
+  "changelog": "• Sincronización automática del paciente activo entre Pacientes, Consulta Médica, Historial/Notas y Pediatría.\n• Sincronización bidireccional Consulta Médica ↔ Pediatría (controles, peso, talla, PC y P. Abdominal).\n• Peso con 3 decimales (ej. 9.990 kg) en Consulta Médica, Pediatría e Historia Clínica.\n• Tablas oficiales OMS 0–24 meses, 2–5 años y 5–19 años diferenciadas Niño/Niña; elimina etiqueta de adulto (<18.5) en menores.\n• Expediente e Historia Clínica automáticos según edad (<18 años: formato pediátrico con APP Prenatal, Perinatal y Postnatal).\n• Orden alfabético A–Z real (sin distinción de mayúsculas ni acentos) y búsqueda rápida por Nombre y CURP en todos los módulos.\n• Mayor seguridad de guardado con checkpoint WAL automático y registro de errores (error_log.txt).\n• Incluye actualización automática silenciosa dentro del programa.",
+  "download_url": "https://github.com/pepe-800/lile_expedientes2.-/releases/download/v2.5.5/1_Instalador_LiLe_Expedientes_2.5_Setup.exe"
 }
